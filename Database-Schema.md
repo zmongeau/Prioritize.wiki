@@ -1,9 +1,13 @@
-Purpose: Detail the structure of the Firestore database used in the app.
+# Purpose
+With our app, we wanted our database to be able to store any data being submitted by the user. This includes the data made for their profiles, information about the tasks they create, and any reviews of the app that they may leave. This is so we can collect and store any necessary information that may be important to document from the user
 
-Database Diagram. Visual representation of the collections and documents.
+# Database Diagram
 
-Collections and Documents. Description of each collection and the structure of its documents.
+# Collections and Documents
 
-Fields and Data Types. Details of the fields within each document, including data types and any relationships between collections.
+# Fields and Data Types 
 
-JSON Schema. 305Soft standard JSON schema
+
+# JSON Schema
+
+
