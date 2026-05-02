@@ -1,7 +1,11 @@
-Purpose: Document the Web APIs and your own cloud functions used by the app, including endpoints, request methods, and data formats.
+# Purpose
+No Web APIs or Cloud Functions were utilized in our app. Initally, when constructing the app, we wanted to use an API with Google Gemini to incorporate our AI Companion. However, using this method kept resulting in errors where we could not get the AI to work properly. Instead, we used Firebase AI Logic integration and Flutterflow's AI Agents as our substitute for using an API call for our AI.
 
-API Endpoints: List of API endpoints with descriptions of their purpose.
+# API Endpoints
+N/A
 
-Request and Response Formats: Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, then provide the JSON schema.
+# Request and Response Formats
+N/A
 
-Authentication: Description of any authentication mechanisms used (e.g. API keys and how they are managed).
+# Authentication
+N/A
