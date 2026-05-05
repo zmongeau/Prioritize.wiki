@@ -2,6 +2,8 @@
 With our app, we wanted our database to be able to store any data being submitted by the user. This includes the data made for their profiles, information about the tasks they create, and any reviews of the app that they may leave. This is so we can collect and store any necessary information that may be important to document from the user
 
 # Database Diagram
+<img width="1188" height="522" alt="image" src="https://github.com/user-attachments/assets/bcc49138-d7c2-48ec-8dd8-5f892fdd00bd" />
+
 
 # Collections and Documents
 In the database, we utilize three separate collections. TaskData, which collects the data for tasks created by the user. UserData, which collects information from the user for their profile. Lastly, we have ratings, which collects the user feedback and ratings based on how they would rate the app. Inside of each collection, there are documents that contain all the data being provided by the user. Each individual document stores either the task data, user data, or rating, depending on the collection holding the documents
